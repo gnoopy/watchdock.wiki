@@ -1,1 +1,2 @@
-Welcome to the simple-docker-dashboard wiki!
+Developers may need a simple dashboard for docker to have consistent overview. This tool could be helpful for developers who want to check docker resources at a glance in their development environment. This tool will not expand the scope for production service operation. We would like to give better convenience to coders and let them save their …
+
