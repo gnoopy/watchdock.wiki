@@ -1,6 +1,4 @@
-Developers may need a simple dashboard for docker to have consistent overview. This tool could be helpful for developers who want to check docker resources at a glance in their development environment. This tool will not expand the scope for production service operation. We would like to give better convenience to coders and let them save their effort through this neat GUI tool
-
-
+Developers may need a simple dashboard for docker to have a consistent overview. This tool could be helpful for developers who want to check docker resources at a glance in their development environment. This tool will not expand the scope for production service operation. We would like to give better convenience to coders and let them save their effort through this neat GUI tool
 
 
 # Watchdock 
@@ -8,14 +6,13 @@ Developers may need a simple dashboard for docker to have consistent overview. T
 
 [![Build Status](https://travis-ci.org/gnoopy/watchdock.svg?branch=master)](https://travis-ci.org/gnoopy/watchdock)
 [![Test Coverage](https://api.codeclimate.com/v1/badges/a4a236451d5f7b0f5968/test_coverage)](https://codeclimate.com/github/gnoopy/watchdock/test_coverage)
-[![release](http://github-release-version.herokuapp.com/github/gnoopy/watchdock/release.svg?style=flat)](https://github.com/gnoopy/watchdock/releases/latest)
-
+[![GitHub release](https://img.shields.io/badge/release-v0.7.6-green.svg)](https://github.com/gnoopy/watchdock/releases/tag/v0.7.6)
 
 ----
 
-There are many great, multi-functinoal and beautiful GUI tools for `docker` engineers out there. As a beginner, however, I feel those are too complex for me to use in my development environment. Watchdock will give you quick overview and monitoring method of docker with `light` and `fast` UI operation. Moreover this tool will contribute to your docker study with easy understanding and learning curve at private development space.
+There are many great, multi-functional and beautiful GUI tools for `docker` engineers out there. As a beginner, however, I feel those are too complex for me to use in my development environment. Watchdock will give you quick overview and monitoring method of docker with `light` and `fast` UI operation. Moreover, this tool will contribute to your docker study with easy understanding and the learning curve at private development space.
 
-Although I don't want you to expect more features surpassing great docker tools like [`Kubernetes`](https://kubernetes.io/) or [`Kitematic`](https://kitematic.com/) for commercial service operation, I have a goal to help devleopers can reduce their time and feel its usefulness. 
+Although I don't want you to expect more features surpassing great docker tools like [`Kubernetes`](https://kubernetes.io/) or [`Kitematic`](https://kitematic.com/) for commercial service operation, I have a goal to help developers can reduce their time and feel its usefulness. 
 
 ## The major objectives of this tool
 1. Less typing docker commands during development
@@ -27,8 +24,11 @@ Although I don't want you to expect more features surpassing great docker tools 
 
 
 ## History
-- Version 0.6 - 03/10/2018 - Vagrant docker information consolidation feature
-- Version 0.5 - 03/09/2018
+
+- v0.7.6   - 03/17/2018 - SSH for double clicked container, Automated pytest and coverage test
+- rel-v0.7 - 03/12/2018 - Docker image delete 
+- rel-v0.6 - 03/10/2018 - Vagrant docker information consolidation feature
+- Version 0.5   - 03/09/2018
 ![Screenshot](screenshot.png)
 
 
@@ -40,7 +40,16 @@ Although I don't want you to expect more features surpassing great docker tools 
 
 ## Installation & Execution
 
-### Mac & Windows
+### Mac 
+```
+brew install wxmac wxpython
+pip install -r requirements.txt
+python watchdock/run.py
+
+```
+
+
+### Windows
 ```
 pip install -r requirements.txt
 python watchdock/run.py
@@ -74,6 +83,7 @@ apt-get install -y libjpeg-dev libtiff-dev \
 
 
 ## Current Features
+- SSH to double clicked container for Windows, Mac, and Ubuntu
 - Container/Image/System Information check
 - Container survival (start,stop,restart )
 - Process information of each container
@@ -84,10 +94,10 @@ apt-get install -y libjpeg-dev libtiff-dev \
 
 
 ## Roadmap
+- Container delete
+- Attaching management tools (eg. sql query tool, web browser etc.)
+- Volume management
 - Network management
-- Coloring for better readiability
 - Advanced Image management
-- Attaching shell
 - Deployment management
-- Universal installer for Mac, Windows and Ubuntu
-
+- Universal installer for Mac, Windows, and Ubuntu
